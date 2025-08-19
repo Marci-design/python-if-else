@@ -1,0 +1,45 @@
+Discount Calculator
+
+A simple Python program that calculates the final price of an item after applying a discount.
+
+Features
+
+Prompts the user to enter the original price of an item.
+
+Prompts the user to enter a discount percentage.
+
+Applies the discount only if it is 20% or higher.
+
+Displays the final price after applying the discount or the original price if no discount is applied.
+
+How to Use
+
+Make sure you have Python installed on your computer.
+
+Run the program:
+
+python discount_calculator.py
+
+
+Enter the original price of the item when prompted.
+
+Enter the discount percentage when prompted.
+
+The program will display the final price or the original price if no discount was applied.
+
+Example
+Enter the original price of the item: 100
+Enter the discount percentage: 25
+Final price after applying the discount: $75.00
+
+Enter the original price of the item: 100
+Enter the discount percentage: 10
+No discount applied. Original price: $100.00
+
+Function
+
+calculate_discount(price, discount_percent):
+
+Takes the original price and discount percentage as parameters.
+
+Returns the discounted price if the discount is 20% or higher; otherwise, returns the original price.
